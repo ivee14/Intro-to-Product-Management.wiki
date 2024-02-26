@@ -7,3 +7,4 @@ Here is my Documentation.
 --- | --- | ---
 |pm is good | pm is amazing | pm is the worlds best skill |
 
+![This is a pm image](https://github.com/ivee14/Intro-to-Product-Management/blob/main/picture2.png)
